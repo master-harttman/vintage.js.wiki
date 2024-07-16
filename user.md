@@ -7,7 +7,8 @@
 
 properties class `User`
 
-``js
+```js
+
 User {
   id: '1246481968627974204',
   bot: false,
@@ -17,10 +18,11 @@ User {
   discriminator: '0',
   publicFlags: 128
 }
+
 ```
 
 use it in vintage
-
-`$author[id]` == `<client>.author.id`: return id author.
-`$author[username]` == `<client.author.username`: return display name.
+<br>
+`$author[id]` == `<client>.author.id`: return id author.<br>
+`$author[username]` == `<client.author.username`: return display name.<br>
 and .etc
