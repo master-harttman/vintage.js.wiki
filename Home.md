@@ -17,8 +17,8 @@ const bot = new Client({
   token: `${process.env.token}`
 });
 
-bot.command("$Hello", "Hello, $author[username]");
-bot.command("$say", "$message[1;]");
+bot.command("$Hello", "Hello, #author[username]");
+bot.command("$say", "#message[1;]");
 bot.start();
 ```
 
